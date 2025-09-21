@@ -1,0 +1,281 @@
+<resources>
+    <string name="app_name">InfoBook</string>
+
+    <string name= "United_Kingdom">
+        \n
+        <b>Capital</b>\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t: \t\tLondon \n
+        <b>Largest City</b>\t\t\t\t\t\t\t\t\t: \t\tLondon \n
+        <b>National Language</b>\t\t: \t\tEnglish \n
+        <b>Total Area</b>\t\t\t\t\t\t\t\t\t\t\t: \t\t242,295 km2 \n
+        <b>Currency</b>\t\t\t\t\t\t\t\t\t\t\t\t: \t\tGBP \n\n
+
+        <b>UNITED KINGDOM</b>
+
+\n\n\t\t The United Kingdom of Great Britain and Northern Ireland, commonly known as the United Kingdom (UK) or Britain, is an island nation in Northwestern Europe. It comprises four countries: England, Scotland, Wales, and Northern Ireland.
+
+\n\n\t\t The UK includes the island of Great Britain, the northeast part of Ireland, and most of the smaller islands in the British Isles, covering 244,376 square kilometres. Northern Ireland shares a land border with the Republic of Ireland, while the rest of the UK is surrounded by the Atlantic Ocean, North Sea, English Channel, Celtic Sea, and Irish Sea. Its capital and largest city is London; Edinburgh, Cardiff, and Belfast are the national capitals of Scotland, Wales, and Northern Ireland respectively.
+
+\n\n\t\t The country has been inhabited since the Neolithic period. Conquests and settlements by Romans, Anglo-Saxons, and Normans shaped its early history. England expanded and united with Wales and Scotland over time, forming Great Britain, and later incorporated Ireland. Most of Ireland became independent in 1922, leading to the current UK structure.
+
+\n\n\t\t The UK led the world’s industrial revolution and dominated global trade and industry during the 19th and early 20th centuries, ruling the largest empire in history. Decolonization after the world wars transformed its global standing.
+
+\n\n\t\t A constitutional monarchy and parliamentary democracy, the UK operates with devolved governments in Scotland, Wales, and Northern Ireland. It is a developed nation with an advanced economy, a major exporter and importer, and one of Europe’s leading military powers. British culture, language, literature, music, and sport have worldwide influence, and the UK remains active in global organizations.
+
+    </string>
+
+    <string name= "Russia">
+        \n
+        <b>Capital</b>\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t: \t\tMoscow \n
+        <b>Largest City</b>\t\t\t\t\t\t\t\t\t: \t\tMoscow \n
+        <b>National Language</b>\t\t: \t\tRussian \n
+        <b>Total Area</b>\t\t\t\t\t\t\t\t\t\t\t: \t\t17,098,246 km2 \n
+        <b>Currency</b>\t\t\t\t\t\t\t\t\t\t\t\t: \t\tRUB \n\n
+
+        <b>RUSSIA</b>
+
+\n\n\t\t Russia, or the Russian Federation, is the largest country in the world, spanning Eastern Europe and North Asia across eleven time zones. It shares land borders with fourteen countries. With over 140 million inhabitants, Russia is the most populous country in Europe and the ninth most populous globally. Moscow, the capital, is the most populous metropolitan area in Europe, and Saint Petersburg is the second-largest city and cultural center.
+
+\n\n\t\t Human settlement in modern Russia dates back to the Lower Paleolithic era. The East Slavs emerged between the 3rd and 8th centuries AD, and the first East Slavic state, Kievan Rus\', arose in the 9th century. In 988, Kievan Rus\' adopted Orthodox Christianity from the Byzantine Empire. After disintegration, the Grand Duchy of Moscow led the unification of Russian lands, culminating in the Tsardom of Russia in 1547. By the early 18th century, Russia had expanded into the vast Russian Empire, the third-largest empire in history.
+
+\n\n\t\t The Russian Revolution in 1917 abolished monarchy, establishing the Russian SFSR—the world\'s first constitutionally socialist state. After the Russian Civil War, the Soviet Union was formed, with Russia as its largest constituent. The Soviet era saw rapid industrialization, the devastating effects of Stalin’s rule, a decisive role in World War II, and competition with the United States during the Cold War. Achievements included the first human-made satellite and the first human spaceflight.
+
+\n\n\t\t Following the dissolution of the Soviet Union in 1991, Russia emerged as the Russian Federation with a federal multiparty republic system. It is recognized as a major global power with the world’s largest nuclear arsenal and one of the highest military expenditures. Its economy relies heavily on vast mineral and energy resources, especially oil and natural gas.
+
+\n\n\t\t Nonetheless, Russia faces significant challenges, including authoritarian governance, media restrictions, widespread corruption, demographic decline, and international sanctions related to its 2022 invasion of Ukraine. It remains a critical player in international organizations and global affairs.
+    </string>
+
+    <string name= "India">
+        \n
+        <b>Capital</b>\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t: \t\tNew Delhi \n
+        <b>Largest City</b>\t\t\t\t\t\t\t\t\t: \t\tMumbai \n
+        <b>National Language</b>\t\t: \t\tHindi \n
+        <b>Total Area</b>\t\t\t\t\t\t\t\t\t\t\t: \t\t3,287,263 km2 \n
+        <b>Currency</b>\t\t\t\t\t\t\t\t\t\t\t\t: \t\tINR \n\n
+
+        <b>India</b>
+
+\n\n\t\t India, officially known as the Republic of India, is the seventh-largest country by area and has been the most populous country since 2023, with over 1.46 billion people. Located in South Asia, it is a diverse nation with rich cultural heritage and varied geography, stretching from the snow-covered Himalayas in the north to the tropical rainforests in the south.
+
+\n\n\t\t The country covers about 3.3 million square kilometers and is bounded by the Great Himalayas to the north, the Bay of Bengal to the east, the Arabian Sea to the west, and the Indian Ocean to the south. It shares land borders with Afghanistan, Pakistan, China, Bhutan, Nepal, Myanmar, and Bangladesh. India’s coastline extends approximately 7,517 kilometers, including the mainland and its island territories such as Lakshadweep and the Andaman and Nicobar Islands.
+
+\n\n\t\t India’s population is distributed unevenly, with Uttar Pradesh being the most populous state, housing around 166 million people. Other densely populated states include West Bengal, Bihar, Maharashtra, and Andhra Pradesh. The literacy rate is approximately 74%, and there are 22 officially recognized languages, with Hindi as the official language and English widely used in administration and education.
+
+\n\n\t\t India is a federal parliamentary democratic republic, with 28 states and 8 union territories. The capital city is New Delhi. The Indian Constitution, enacted in 1950, guides the country’s democratic governance structure, comprising the President as head of state, the Prime Minister as head of government, a bicameral parliament, and an independent judiciary headed by the Supreme Court.
+
+\n\n\t\t The country has experienced rapid economic growth, becoming a major global IT and industrial hub. Despite development gains, India faces challenges including poverty, gender inequality, malnutrition, and air pollution. India maintains a diverse cultural landscape, influential film and music industries, and a strong tradition of democratic governance.
+    </string>
+
+    <string name= "Canada">
+        \n
+        <b>Capital</b>\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t: \t\tOttawa \n
+        <b>Largest City</b>\t\t\t\t\t\t\t\t\t: \t\tToronto \n
+        <b>National Language</b>\t\t: \t\tEnglish, French \n
+        <b>Total Area</b>\t\t\t\t\t\t\t\t\t\t\t: \t\t9,984,670 km2 \n
+        <b>Currency</b>\t\t\t\t\t\t\t\t\t\t\t\t: \t\tCAD \n\n
+
+        <b>Canada</b>
+
+\n\n\t\t Canada is the second-largest country in the world by area, spanning 9.98 million square kilometers across North America from the Atlantic to the Pacific and up to the Arctic Ocean. Its vast geography shapes a diverse environment, including expansive forests, the Rocky Mountains, prairies, and Arctic tundra. The country’s natural beauty is a major draw for tourism, with iconic sites such as Niagara Falls, Banff National Park, and the Northern Lights attracting millions of visitors each year.
+
+\n\n\t\t The population of Canada reached approximately 41.5 million in 2025, with most Canadians living in urban centers like Toronto, Montreal, Vancouver, and Calgary. Canada is a multicultural society, recognized for its inclusive immigration policies and strong social safety nets. English and French are its official languages, reflecting both British and French colonial histories; the capital city is Ottawa, and most major cities exhibit vibrant cultural and linguistic diversity.
+
+\n\n\t\t Canada is a federal parliamentary democracy and constitutional monarchy, with King Charles III as the head of state, represented domestically by a Governor-General, and a prime minister leading the government. The Canadian political system is known for stability, high standards of living, and a strong focus on civil liberties and human rights. The nation was officially formed with Confederation in 1867 and has since built a reputation as one of the world’s most progressive and peaceful countries.
+
+\n\n\t\t Economically, Canada ranks among the richest countries globally, with a resilient and advanced economy driven by natural resource exports, a dominant services sector, and technological innovation. The country is a leader in clean energy and sustainable development, and continues to experience growth in employment and population thanks to robust immigration and foreign investment policies. Canada’s economy remains strongly connected to global trade, with the United States as its largest trading partner and a reputation for openness and competitive business environments.
+
+    </string>
+
+    <string name= "China">
+        \n
+        <b>Capital</b>\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t: \t\tBeijing \n
+        <b>Largest City</b>\t\t\t\t\t\t\t\t\t: \t\tShanghai \n
+        <b>National Language</b>\t\t: \t\tStandard Chinese \n
+        <b>Total Area</b>\t\t\t\t\t\t\t\t\t\t\t: \t\t9,596,961 km2 \n
+        <b>Currency</b>\t\t\t\t\t\t\t\t\t\t\t\t: \t\tCNY \n\n
+
+        <b>China</b>
+
+\n\n\t\t China, officially known as the People\'s Republic of China (PRC), is the world\'s most populous country, home to over 1.4 billion people and spanning nearly 9.6 million square kilometers in East Asia. It neighbors fourteen countries and governs a vast territory divided into 33 province-level administrative regions, with Beijing as its capital and Shanghai as its largest and most influential city. China boasts a continuous history dating back thousands of years, recognized as a cradle of civilization and celebrated for contributions to philosophy, science, art, and technology. Major dynastic eras such as the Han, Tang, Ming, and Qing have left lasting marks on both local and global culture.
+
+\n\n\t\t The Chinese economy has grown rapidly since market reforms began in 1978, averaging more than 9% annual GDP growth for several decades and lifting nearly 800 million people out of extreme poverty. As of 2025, China maintains its position as the world’s second-largest economy by nominal GDP and the largest by purchasing power parity (PPP). It is global leader in manufacturing, exports, and high-tech industries, such as electric vehicles, batteries, and telecommunications. Recent economic performance remains resilient, with GDP expanding by 5.3% in the first half of 2025, fueled by robust industrial output, strong exports, and targeted investments, though domestic consumption and private investment lag behind.
+
+\n\n\t\t China\'s rapid development has led to significant social improvements, including enhanced education and healthcare access and the eradication of extreme poverty. The nation is transitioning toward an advanced service sector, which now accounts for over half of GDP, although economic, environmental, and demographic challenges require policy adaptation and reform. The one-party state under the Chinese Communist Party (CCP) exerts strong centralized control, and current president Xi Jinping’s administration is noted for ongoing efforts to consolidate power and heighten government oversight.
+
+\n\n\t\t As a world power, China plays a crucial role in international diplomacy, global trade, and innovation. It remains both a leading producer and consumer in key markets and continues to invest in infrastructure, science, and technology while aiming to resolve structural imbalances and environmental concerns. China’s future trajectory will depend on navigating these challenges while sustaining economic growth and social stability in an increasingly interconnected world.
+
+
+
+    </string>
+
+    <string name= "USA">
+        \n
+        <b>Capital</b>\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t: \t\tWashington, D.C. \n
+        <b>Largest City</b>\t\t\t\t\t\t\t\t\t: \t\tNew York City \n
+        <b>National Language</b>\t\t: \t\tEnglish \n
+        <b>Total Area</b>\t\t\t\t\t\t\t\t\t\t\t: \t\t9,833,520 km2 \n
+        <b>Currency</b>\t\t\t\t\t\t\t\t\t\t\t\t: \t\tUSD \n\n
+
+        <b>United States of America</b>
+
+\n\n\t\t The United States of America (USA) is a federal republic in North America, comprised of 50 states and a federal capital district, Washington, D.C. It spans 9,833,520 sq km, making it the third largest country in the world by area, and is bordered by Canada to the north and Mexico to the south, with Alaska in the northwest and Hawaii in the Pacific. As of 2025, the population is estimated at around 343 million, ranked third globally, with most Americans living in urban areas spread from New York City and Los Angeles to Houston and Chicago.
+
+\n\n\t\t The United States was founded in 1776 following the Declaration of Independence from Britain, an event that led to the formation of a country shaped by ideals of democracy and liberty. It grew rapidly through territorial expansion, immigration, waves of innovation, and a history marked by major events such as the Civil War, World Wars, and the Cold War. Today it is known for its vibrant multicultural society, driven by centuries of immigration and dynamic urban development.
+
+\n\n\t\t Economically, the USA is the world’s largest economy, accounting for over a quarter of global nominal GDP in 2025, with a value of $27.4 trillion. Its wealth is powered by diverse industries—from high-tech, finance, aerospace, and automotive, to agriculture, energy extraction, and entertainment—and it remains the most significant source and destination for global investment capital. American culture, including music, film, and television, is enormously influential worldwide, and its top universities, like Harvard and MIT, are internationally recognized.
+
+\n\n\t\t The U.S. government is a constitutional federal republic with three branches: executive (President Donald Trump as of 2025), legislative (Senate and House of Representatives), and judicial. Seen as the world’s most powerful military nation and a leader in international politics, America plays key roles in global institutions and alliances, but also faces social and economic challenges such as inequality, political polarization, and environmental concerns.
+    </string>
+
+    <string name= "Germany">
+        \n
+        <b>Capital</b>\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t: \t\tBerlin \n
+        <b>Largest City</b>\t\t\t\t\t\t\t\t\t: \t\tBerlin \n
+        <b>National Language</b>\t\t: \t\tGerman \n
+        <b>Total Area</b>\t\t\t\t\t\t\t\t\t\t\t: \t\t357,114 km2 \n
+        <b>Currency</b>\t\t\t\t\t\t\t\t\t\t\t\t: \t\tEUR \n\n
+
+        <b>Germany</b>
+
+\n\n\t\t Germany, officially the Federal Republic of Germany, is a major country located in north-central Europe, with a population estimated at 83.4 million in 2025 and Berlin as its capital. The country covers 357,596 sq km, bordered by nine countries including France, Poland, and Austria, and enjoys a temperate climate with varied landscapes from the North Sea coast to the Bavarian Alps.
+
+\n\n\t\t German is the official language and it has a rich cultural history, being home to many philosophers, artists, and scientists, and world-renowned for events like Oktoberfest and its strong traditions in literature, music, and cinema.
+
+\n\n\t\t Germany is the largest economy in Europe and the third-largest globally by nominal GDP, contributing nearly one quarter of the European Union’s total economic output. It is a global leader in manufacturing, exporting vehicles, machinery, chemicals, and electronics, with exports accounting for 50% of national output. The German economy is characterized as a “social market,” combining free market principles with significant social welfare programs and labor protections. Despite recent challenges from global trade tensions and economic contraction, Germany’s private consumption is expected to recover, supported by lower inflation and rising real incomes, with growth projected to rebound from 2026.
+
+\n\n\t\t Germany is a federal multiparty republic with two legislative houses, led by Chancellor Friedrich Merz and President Frank-Walter Steinmeier as of 2025. It is a founding member of the European Union and the eurozone, and it plays an active role in European and global politics, contributing to peacekeeping, development, and climate initiatives. Urbanization is high, with over 77% of the population living in cities, and life expectancy rates are among the highest in the world, at 78.2 years for men and 83 years for women.
+
+\n\n\t\t In education, research, and innovation, Germany excels in advanced technologies, engineering, and applied sciences, hosting some of the world’s leading universities and research institutions. The country’s cultural sites, efficient infrastructure, strong social safety nets, and high living standards make it both a popular tourist destination and a key participant in international scientific and cultural exchanges.   </string>
+
+    <string name= "TajMahal">
+        \n
+        <b>Location</b>\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t: \t\tAgra, Uttar Pradesh \n
+        <b>Country</b>\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t: \t\tIndia \n
+        <b>Height</b>\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t: \t\t73 m (240 ft) \n
+        <b>Total Area</b>\t\t\t\t\t\t\t\t\t\t\t\t\t: \t\t17 hectares (42 acres) \n
+        <b>Built</b>\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t: \t\t1631–1653 \n\n
+
+        <b>TajMahal</b>
+
+\n\n\t\t The Taj Mahal is a world-famous ivory-white marble mausoleum located on the right bank of the Yamuna River in Agra, Uttar Pradesh, India. Commissioned by the Mughal emperor Shah Jahan in 1631, it was built in memory of his beloved wife, Mumtaz Mahal, and also houses Shah Jahan’s own tomb. Construction of the main mausoleum was finished in 1648, while the entire complex, including the mosque, jawab (mirror building), gateways, and gardens, was completed by 1653 with the help of more than 20,000 artisans and craftsmen from various regions.
+
+\n\n\t\t The Taj Mahal complex spans around 17 hectares (42 acres) and is set within formal Mughal gardens bounded by a crenellated wall on three sides. Its design draws from Indo-Islamic, Persian, and Mughal architectural traditions, creating a masterpiece of symmetry, balance, and detail. The main mausoleum is constructed entirely of white marble inlaid with semi-precious stones, topped with a characteristic dome and surrounded by four slender minarets strategically placed for visual symmetry rather than prayer calls. Other key structures, such as the mosque and guest house, make use of red sandstone, creating a striking color contrast representative of imperial Mughal style.
+
+\n\n\t\t The interiors of the Taj Mahal mausoleum exhibit the hasht bishisht principle—symbolizing the eight levels of paradise in Islamic thought—and contain intricately decorated cenotaphs of Mumtaz Mahal and Shah Jahan. The entire complex was designed as an earthly replica of paradise, with watercourses, marble walkways, and a garden split by cross-axial paths. This artistry and symbolism led to the Taj Mahal\'s recognition as a UNESCO World Heritage Site in 1983, celebrated as \"the jewel of Islamic art in India and one of the universally admired masterpieces of the world\'s heritage.\" Today, the Taj Mahal stands as a symbol of love, a centerpiece of Indian history, and a major global tourist attraction.
+
+    </string>
+
+    <string name= "MuseumOfFuture">
+        \n
+        <b>Established</b>\t: \t\tFebruary 22, 2022 \n
+        <b>Location</b>\t\t\t\t: \t\tDubai, United Arab Emirates \n
+        <b>Type</b>\t\t\t\t\t\t\t\t: \t\tExhibition and Immersive theatre \n
+        <b>Founder</b>\t\t\t\t: \t\tDubai government \n
+        <b>Architect</b>\t\t\t: \t\tKilla Design \n\n
+
+        <b>Museum of the Future</b>
+
+\n\n\t\t The Museum of the Future in Dubai is a remarkable example of visionary architecture and innovation. Located in the city\'s Financial District, this seven-floor museum is dedicated to the exploration of future science, technology, and design. What truly makes it stand out is its torus-shaped building, with a gleaming stainless steel facade inscribed with Arabic poetry written by Dubai\'s ruler, Sheikh Mohammed bin Rashid Al Maktoum, symbolizing hope, creativity, and the spirit of innovation.
+
+\n\n\t\t The structure itself is a fusion of advanced engineering and cultural symbolism. Designed by Shaun Killa and engineered by Buro Happold, the museum sits atop a green hill that represents the earth and history. The iconic circular façade – made from 1,024 unique stainless steel panels created using robotic and parametric design technologies – is illuminated both day and night by LED lighting in the calligraphy windows that double as functional exhibition spaces. The building is also pillar-free, relying on 2,400 diagonally intersecting steel beams for support, further demonstrating cutting-edge construction techniques.
+
+\n\n\t\t Inside, visitors embark on a journey through themed floors that imagine life in the year 2071. Exhibits include an orbital space station, ecology and bioengineering showcases, sensory therapy areas, a technology incubator, and interactive zones for children, all designed to spark wonder and creative thinking about the world to come. The museum is an incubator for ideas, inviting inventors, researchers, and entrepreneurs to experiment with innovations that may shape future society.
+
+\n\n\t\t The Museum of the Future also achieves sustainability milestones, such as LEED Platinum certification, using integrated green technologies and energy-efficient systems. As a result, it has quickly become a global icon – celebrated as “the most beautiful building in the world” – and a major attraction for anyone curious about what tomorrow holds.
+    </string>
+
+    <string name= "Louvre">
+        \n
+        <b>Established</b>\t: \t\t10 August 1793 \n
+        <b>Location</b>\t\t\t\t: \t\tMusée du Louvre, Paris, France \n
+        <b>Type</b>\t\t\t\t\t\t\t\t: \t\tArt museum and historic site \n
+        <b>Collection</b>\t\t: \t\t615,797 in 2019 \n
+        <b>Visitors</b>\t\t\t\t\t: \t\t8.7 million (2024) \n\n
+
+        <b>Louvre</b>
+
+\n\n\t\t The Louvre Museum (French: Musée du Louvre [myze dy luvʁ]) is France’s national art museum and one of the most renowned museums in the world. Situated on the Right Bank of the Seine in Paris\'s 1st arrondissement, the Louvre displays some of the most celebrated masterpieces of Western art, including the Mona Lisa, Venus de Milo, and Winged Victory. Its home, now called the Louvre Palace, was originally constructed as a fortress by Philip II in the late 12th century; remains of this medieval structure are preserved in the museum’s basement.
+
+\n\n\t\t Over the centuries, the fortress gradually lost its defensive purpose and was transformed into a royal palace by Francis I in 1546. The Louvre Palace underwent repeated expansions, renovations, and redesigns, reflecting French architectural styles from the Medieval and Renaissance eras to Baroque, Neoclassical, and Modern periods. When Louis XIV moved his court to Versailles in 1682, the Louvre became a space for displaying royal art collections. It also provided residence for various academies, including the Académie Royale de Peinture et de Sculpture, for over a century.
+
+\n\n\t\t The idea of a public museum evolved during the French Revolution, and on 10 August 1793, the Louvre opened its doors as a museum with a collection of 537 paintings, mostly from confiscated royal and church property. The collection expanded rapidly due to acquisitions, especially during the Napoleonic era, and the museum was even called Musée Napoléon for a time. In the 19th and 20th centuries, the Louvre underwent major extensions, growing both in size and significance, and it is now regarded as the world’s largest museum.
+
+\n\n\t\t Today, the Louvre displays around 35,000 works in eight curatorial departments and welcomes millions of visitors each year, making it the most-visited museum in the world as of 2023 and 2024. The museum is not just about paintings; it also showcases vast collections of sculptures, decorative arts, prints, drawings, and antiquities from ancient Egypt, the Near East, Greece, Rome, and Islamic civilizations, offering a comprehensive journey through global art history.
+    </string>
+
+    <string name= "StateHermitageMuseum">
+        \n
+        <b>Established</b>\t: \t\t1764; 261 years ago \n
+        <b>Location</b>\t\t\t\t: \t\tSaint Petersburg, Russia \n
+        <b>Type</b>\t\t\t\t\t\t\t\t: \t\tPaintings  \n
+        <b>Collection</b>\t\t: \t\t3 million \n
+        <b>Visitors</b>\t\t\t\t\t: \t\t2,812,913 \n\n
+
+        <b>State Hermitage Museum</b>
+
+\n\n\t\t The State Hermitage Museum in St. Petersburg, Russia, is one of the largest and most prestigious art museums in the world, renowned for its extensive collections and grand architecture. Founded in 1764 by Empress Catherine the Great, the museum began with a purchase of hundreds of masterpieces from European artists and quickly grew due to Catherine’s vision of elevating Russia’s cultural status. Today, the Hermitage’s holdings have expanded to over three million items, representing centuries of artistic achievement and diverse regions ranging from Antiquity and Western Europe to Russia and Asia.
+
+\n\n\t\t The museum complex, situated along the Neva River, consists of six historic buildings—including the famous Winter Palace, the Small, Old, and New Hermitages, and the Hermitage Theatre—all open to the public.
+
+\n\n\t\t The architecture spans Baroque, Neoclassical, and Imperial Russian styles, with the Winter Palace originally serving as the residence of Russian emperors. Additions such as the Great Hermitage and Hermitage Theatre, designed in the late 18th century, showcase Russia’s opulent tastes and ambitions as a European power.
+
+\n\n\t\t The Hermitage was opened to the public in 1852, under Emperor Nicholas I, and later became national property after the 1917 Russian Revolution. The museum’s collections grew through acquisitions, state requisitions, and donations: it now includes 17,000 paintings, 600,000 graphic works, 12,000 sculptures, and hundreds of thousands of archaeological and numismatic objects. Highlights include works by da Vinci, Rembrandt, Raphael, Rubens, Picasso, Matisse, and a world-class collection of Dutch, Italian, and French masters, as well as remarkable decorative arts and ancient Greek and Scythian treasures.
+
+\n\n\t\t he Hermitage stands as a symbol of Russian cultural heritage, attracting more than 2.8 million visitors annually. It is celebrated both for its size and for the depth of its collections, which have played a major role in international art scholarship and diplomacy. The museum’s dedication to preservation, education, and global outreach ensure its continuing importance as a landmark for art lovers and researchers around the world.
+    </string>
+
+    <string name= "MetropolitanMuseumofArt">
+        \n
+        <b>Established</b>\t\t\t\t\t\t\t\t\t: \t\tApril 13, 1870 \n
+        <b>Location</b>\t\t\t\t\t\t\t\t\t\t\t\t: \t\tNew York, U.S. \n
+        <b>Type</b>\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t: \t\tArt museum  \n
+        <b>Collection</b>\t\t\t\t\t\t\t\t\t\t: \t\t2 million \n
+        <b>Visitors</b>\t\t\t\t\t\t\t\t\t\t\t\t\t: \t\t5,727,258 \n\n
+
+        <b>Metropolitan Museum of Art</b>
+
+\n\n\t\t The Metropolitan Museum of Art—commonly called "the Met"—is an encyclopedic art museum in New York City and the largest art museum in the Americas. Founded in 1870 by a group of artists, philanthropists, and businessmen, the museum aimed to create a national institution to bring art and art education to the American people, rivaling European collections in scope and impact. The creation of the Met was inspired by meetings in Paris in 1866, with John Jay and the Union League Club leading early efforts upon returning to the United States.
+
+\n\n\t\t The museum first opened to the public in 1872 at 681 Fifth Avenue, later moving to its current grand building along Fifth Avenue at Central Park in 1880—a Gothic Revival structure by Calvert Vaux and Jacob Wrey Mould that has been expanded many times over the years. The Met’s main location is among the largest museums in the world by floor area, and a second site called The Cloisters, located in Fort Tryon Park in Upper Manhattan, displays its medieval European art, architecture, and artifacts.
+
+\n\n\t\t The Met\'s encyclopedic collection has grown to include about 1.5 million works (from an earlier peak of over 2 million), divided among 17 curatorial departments. These holdings span five thousand years—from prehistory to the present—and include diverse areas: major collections from ancient Egypt, the ancient Near East, Greece and Rome, Islamic lands, Africa, Asia, Oceania, and the Americas. Its European department showcases Old Masters and Impressionists, while its American and modern art holdings are also world-renowned. In addition, the Met possesses outstanding collections of musical instruments, costumes, textiles, decorative arts, arms, and armor.
+
+\n\n\t\t With 5.7 million visitors in 2024, the Met is the most-visited museum in the United States and among the world\'s leading art museums by attendance. Its commitment to public access and education is reflected in its rich array of public and digital programs; the museum continues to be a vital resource, inspiring millions through its vast and varied collections and its role at the heart of New York’s cultural life.
+    </string>
+
+    <string name= "GrandEgyptianMuseum">
+        \n
+        <b>Established</b>\t\t\t\t\t\t\t\t\t\t: \t\t12 March 2012 \n
+        <b>Location</b>\t\t\t\t\t\t\t\t\t\t\t\t\t: \t\tGiza, Egypt \n
+        <b>Type</b>\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t: \t\tMuseum \n
+        <b>Collection</b>\t\t\t\t\t\t\t\t\t\t\t: \t\t$1 billion \n
+        <b>Floor area</b>\t\t\t\t\t\t\t\t\t\t\t: \t\t5,300,000 sq ft \n\n
+
+        <b>GrandEgyptianMuseum</b>
+
+\n\n\t\t The Grand Egyptian Museum (GEM) is a monumental archaeological and national museum located in Giza, Egypt, just 2 kilometers from the famous Pyramids of Giza. Designed by Heneghan Peng Architects and completed in 2023, it is the largest museum in the world devoted to a single civilization—ancient Egypt—and stands out for both its modern architecture and immense scale, covering more than 500,000 square meters.
+
+\n\n\t\t The museum was launched to bring together Egypt’s immense treasures, including artifacts that were previously spread across several institutions, most notably the older Egyptian Museum in Cairo. Its most renowned attraction is the spectacular complete collection of King Tutankhamun, comprising over 5,000 objects displayed together for the first time, and showcased within a 7,500-square-meter dedicated gallery. Other highlights include the colossal Statue of Ramesses II, restored ancient solar boats, and items from the collections of Queen Hetepheres and Yuya and Thuyu.
+
+\n\n\t\t The GEM’s galleries span every era of Egyptian civilization, from the Predynastic Period through the Greco-Roman era—a total of over 100,000 artifacts—making it both a research center and a cultural attraction for millions of visitors annually. It also features advanced conservation laboratories, spaces for temporary exhibits, children\'s museum, and immersive audio-visual installations that blend historic and contemporary experiences. The official grand opening is scheduled for November 1, 2025, with further expansion integrating the surrounding tourism zone, including walkways to the Pyramids Plateau, landscaped gardens, and conference facilities.
+
+\n\n\t\t With its innovative design, state-of-the-art facilities, and unparalleled collection, the Grand Egyptian Museum offers a transformative new home for Egypt’s ancient legacy and is poised to become one of the world’s great centers for archaeology, history, and global cultural heritage.    </string>
+
+    <string name= "TechnoGamerz">
+        \n
+        <b>Real Name</b>\t\t\t\t\t\t\t\t: \t\tUjjwal Chaurasia \n
+        <b>Born</b>\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t: \t\t12January 2002 (age 23) \n
+        <b>Nationality</b>\t\t\t\t\t\t\t\t: \t\tIndian \n
+        <b>Occupation</b>\t\t\t\t\t\t\t\t: \t\tYouTuber, gaming\n
+        <b>Subscribers</b>\t\t\t\t\t\t\t: \t\t47 Million \n\n
+
+        <b>Techno Gamerz</b>
+
+\n\n\t\t Techno Gamerz is the online name of Ujjwal Chaurasia, one of India’s most prominent gaming content creators and YouTubers. He started his YouTube channel in 2017 and quickly rose to fame due to his engaging style of gameplay commentary, mostly in Hindi, which appeals to a wide audience across South Asia. His videos feature popular action and adventure games like GTA V, Minecraft, and BGMI, often with narrative and cinematic storytelling elements that make his content more relatable and entertaining for young gamers.
+
+\n\n\t\t With millions of subscribers, Techno Gamerz has become one of the country’s top gaming influencers, frequently trending for his new uploads and collaborations with other creators. His success is largely attributed to episodic series, in which he builds captivating stories within games, inviting viewers to follow along as characters face challenges and adventures. He also interacts with viewers through social media, providing updates and connecting with the gaming community on Instagram, Twitter, and through online events.
+
+\n\n\t\t Beyond entertainment, Techno Gamerz has inspired many young Indians to pursue gaming both as a hobby and as a potential career. He regularly champions gaming culture and streaming, raising awareness about esports, content creation, and online tournaments. As gaming continues to rise in popularity in India, his impact is seen in how more youth are exploring careers in streaming and content creation, all while benefiting from his tips, tutorials, and positive advocacy for gaming as a creative outlet.
+
+    </string>
+
+</resources>
